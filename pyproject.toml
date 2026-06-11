@@ -1,0 +1,9 @@
+[project]
+name = "parsergen"
+version = "0.1.0"
+description = "A from-scratch educational lexer and LR parser generator."
+requires-python = ">=3.13"
+dependencies = []
+
+[tool.unittest]
+start-directory = "parsergen/tests"
